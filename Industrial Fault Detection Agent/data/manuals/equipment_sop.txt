@@ -1,0 +1,5 @@
+ERROR CODE: High Temperature Exceedance on Turbofan Core. Mitigation: If core temperatures exceed 180°C consistently,
+check the coolant line valves immediately. Schedule a physical inspection within 24 hours.
+
+ERROR CODE: High Vibration Spike. Mitigation: Vibration exceeding 4.5 mm/s points to bearing misalignment.
+Initiate structural shutdown and deploy the mechanical response team.
